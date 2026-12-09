@@ -1,9 +1,0 @@
-/* スマホ・iPadでボタンの文字が消える・改行されるのを防ぐ */
-button, .btn, input[type="submit"] {
-  color: #000000 !important;            /* 文字色を黒に強制固定（白文字化を防ぐ） */
-  background-color: #f0f0f0 !important; /* 背景色を薄いグレーに固定 */
-  white-space: nowrap !important;       /* 「次へ」が縦に改行されて隠れるのを防ぐ */
-  min-width: fit-content !important;    /* 文字の幅に合わせてボタンの横幅を確保 */
-  font-size: 16px !important;           /* スマホでも見やすい文字サイズに固定 */
-  padding: 10px 20px !important;        /* ボタン内の余白をしっかり確保 */
-}
